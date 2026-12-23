@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "HighFidelityEphemerisModel.jl"
+abstract: >-
+  HighFidelityEphemerisModel.jl provides equations of motion for high-fidelity
+  ephemeris model dynamics in astrodynamics, compatible with the Julia
+  OrdinaryDiffEq.jl ecosystem. It includes Cartesian and Gauss variational
+  equation formulations, event callback conditions, and ephemeris backends
+  based on SPICE and Ephemerides.jl.
+authors:
+  - family-names: Shimane
+    given-names: Yuri
+    orcid: "https://orcid.org/0000-0001-7728-3780"
+  - family-names: Phung
+    given-names: Derek
+    orcid: "https://orcid.org/0009-0002-3063-5595"
+license: MIT
+repository-code: "https://github.com/Yuricst/HighFidelityEphemerisModel.jl"
+url: "https://yuricst.github.io/HighFidelityEphemerisModel.jl/"
+keywords:
+  - astrodynamics
+  - ephemeris
+  - orbit propagation
+  - spherical harmonics
+  - SPICE
+  - Julia
