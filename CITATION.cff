@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 type: software
 title: "HighFidelityEphemerisModel.jl"
+doi: 10.5281/zenodo.25594985
 abstract: >-
   HighFidelityEphemerisModel.jl provides equations of motion for high-fidelity
   ephemeris model dynamics in astrodynamics, compatible with the Julia
