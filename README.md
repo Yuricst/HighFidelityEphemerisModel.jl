@@ -13,7 +13,9 @@
   <a href="https://app.codecov.io/gh/Yuricst/HighFidelityEphemerisModel.jl">
     <img src="https://codecov.io/gh/Yuricst/HighFidelityEphemerisModel.jl/branch/main/graph/badge.svg" alt="codecov"/>
   </a>
-  <!-- <a href="https://yuricst.github.io/HighFidelityEphemerisModel.jl/">📚Read the docs📚</a> -->
+  <a href="https://doi.org/10.5281/zenodo.25594985">
+    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25594985.svg" alt="DOI"/>
+  </a>
 </p>
 
 `HighFidelityEphemerisModel.jl` provides equations of motion for high-fidelity ephemeris model dynamics compatible with the [`OrdinaryDiffEq.jl`](https://github.com/SciML/OrdinaryDiffEq.jl) ecosystem.
@@ -122,3 +124,20 @@ prob = ODEProblem(eom_stm_NbodySH_SPICE_fd!, x0_stm, tspan, parameters)   # or e
 sol = solve(prob, Vern8(), reltol=1e-14, abstol=1e-14)
 STM = reshape(sol.u[end][7:42], 6, 6)       # final 6-by-6 STM
 ```
+
+## Citing
+
+If you use `HighFidelityEphemerisModel.jl`, please cite it as:
+
+```bibtex
+@misc{shimane2026hfem,
+  author    = {Shimane, Yuri and Phung, Derek},
+  title     = {HighFidelityEphemerisModel.jl},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25594985},
+  url       = {https://doi.org/10.5281/zenodo.25594985}
+}
+```
+
+That DOI is the concept DOI, and it always resolves to the latest archived release. To cite v0.5.0 specifically, use `10.5281/zenodo.25594986`. Citation metadata is also in [`CITATION.cff`](CITATION.cff).
